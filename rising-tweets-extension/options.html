@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font-family: sans-serif; max-width: 420px; padding: 16px; }
+      label { display: block; margin-bottom: 10px; }
+      input[type="number"] { width: 100px; }
+    </style>
+  </head>
+  <body>
+    <h1>Options — Rising Tweets Detector</h1>
+    <label><input type="checkbox" id="enabled" /> Détection active</label>
+    <label><input type="checkbox" id="highlight" /> Surligner les tweets détectés</label>
+    <label><input type="checkbox" id="notify" /> Notification quand un tweet « rising » apparaît</label>
+    <label>
+      Seuil de vues (0 = désactivé) :
+      <input type="number" id="viewsThreshold" min="0" step="1000" />
+    </label>
+    <p id="status">Enregistré.</p>
+    <script src="options.js"></script>
+  </body>
+</html>

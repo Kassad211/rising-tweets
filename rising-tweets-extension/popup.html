@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font-family: sans-serif; width: 240px; padding: 12px; }
+      h1 { font-size: 15px; margin: 0 0 10px; }
+      label { display: flex; gap: 8px; align-items: center; margin-bottom: 10px; }
+      button { width: 100%; padding: 6px; cursor: pointer; }
+      #count { font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <h1>🔥 Rising Tweets</h1>
+    <p>Tweets « rising » détectés : <span id="count">0</span></p>
+    <label><input type="checkbox" id="enabled" /> Détection active</label>
+    <button id="reset">Réinitialiser le compteur</button>
+    <script src="popup.js"></script>
+  </body>
+</html>

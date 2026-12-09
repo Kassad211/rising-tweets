@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Rising Tweets Detector",
+  "version": "1.0.0",
+  "description": "Détecte et met en évidence les tweets « rising » / tendance sur X (Twitter).",
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "permissions": ["storage", "notifications"],
+  "host_permissions": ["https://twitter.com/*", "https://x.com/*"],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://twitter.com/*", "https://x.com/*"],
+      "js": ["content.js"],
+      "css": ["highlight.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Rising Tweets",
+    "default_icon": {
+      "48": "icon.svg"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "rising-tweets-detector@local.extension",
+      "strict_min_version": "109.0"
+    }
+  }
+}

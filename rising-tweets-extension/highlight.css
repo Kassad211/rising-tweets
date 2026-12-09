@@ -1,0 +1,21 @@
+article.rt-rising {
+  position: relative;
+  outline: 2px solid #ff7a00;
+  outline-offset: -2px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(255, 122, 0, 0.55);
+}
+
+.rt-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 10;
+  background: linear-gradient(90deg, #ff7a00, #ff2d78);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  pointer-events: none;
+}
